@@ -1,0 +1,28 @@
+name: Fidelity report
+description: Document a repeatable HTML-to-PPTX rendering mismatch.
+title: "[Fidelity]: "
+labels: ["fidelity"]
+body:
+  - type: textarea
+    id: mismatch
+    attributes:
+      label: Visible mismatch
+      description: Describe the layout, typography, SVG, connector, or table drift.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options:
+        - Source inspection
+        - Initial PPTX preview
+        - Reverse-import preview
+        - Microsoft PowerPoint
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Minimal sanitized fixture
+      description: Attach only content you are authorized to publish.

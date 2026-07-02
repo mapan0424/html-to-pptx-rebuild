@@ -1,0 +1,15 @@
+{
+  "name": "html-to-pptx-rebuild-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codex Skill and zero-dependency inspector for rebuilding fixed-layout HTML slides as editable PPTX files.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "inspect": "node skills/html-to-pptx-rebuild/scripts/inspect-html-slide.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "Apache-2.0"
+}

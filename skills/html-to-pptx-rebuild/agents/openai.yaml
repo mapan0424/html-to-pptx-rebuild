@@ -1,0 +1,7 @@
+interface:
+  display_name: "HTML to PPTX Rebuild"
+  short_description: "Rebuild fixed HTML slides into editable PPTX"
+  default_prompt: "Use $html-to-pptx-rebuild to convert this fixed-layout HTML slide folder into a high-fidelity editable PPTX and verify it by preview and reverse import."
+
+policy:
+  allow_implicit_invocation: true

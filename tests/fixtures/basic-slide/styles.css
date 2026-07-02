@@ -1,0 +1,50 @@
+html,
+body {
+  margin: 0;
+  background: #dbeafe;
+}
+
+.slide {
+  position: relative;
+  width: 1600px;
+  height: 900px;
+  overflow: hidden;
+  background: #ffffff url("assets/background.svg") center / cover no-repeat;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  position: absolute;
+  left: 200px;
+  top: 120px;
+  font-size: 64px;
+  color: #0f172a;
+}
+
+.card {
+  position: absolute;
+  left: 520px;
+  top: 390px;
+  width: 560px;
+  height: 120px;
+  border: 2px solid #2563eb;
+  border-radius: 24px;
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-size: 36px;
+  text-align: center;
+  line-height: 120px;
+}
+
+.icon {
+  position: absolute;
+  left: 1280px;
+  top: 110px;
+  width: 120px;
+  height: 120px;
+}
+
+.arrow-layer {
+  position: absolute;
+  inset: 0;
+}

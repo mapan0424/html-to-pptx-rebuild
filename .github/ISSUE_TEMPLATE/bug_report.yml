@@ -1,0 +1,24 @@
+name: Bug report
+description: Report an inspector or reconstruction-workflow defect.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Minimal sanitized fixture
+      description: Do not upload confidential slides, credentials, or private assets.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Codex surface, Node version, operating system, and exact command.
+    validations:
+      required: true
