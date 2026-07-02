@@ -6,6 +6,10 @@
 
 [English](README.md)
 
+## 工作流程
+
+![HTML 到可编辑 PPTX 的重建流程](docs/workflow.png)
+
 ## 核心能力
 
 - 保留固定 16:9 画布、坐标和图层顺序。

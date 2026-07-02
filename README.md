@@ -11,15 +11,7 @@ This repository packages a Codex Skill and a zero-dependency HTML-slide inspecto
 
 ## Workflow
 
-```mermaid
-flowchart LR
-  A["Fixed HTML"] --> B["Source audit"]
-  B --> C["Canvas + asset map"]
-  C --> D["Artifact Tool rebuild"]
-  D --> E["Editable PPTX"]
-  E --> F["Reverse-import QA"]
-  F -->|"fix visible drift"| D
-```
+![HTML to editable PPTX workflow](docs/workflow.png)
 
 ## What it preserves
 
